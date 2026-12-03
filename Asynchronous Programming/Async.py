@@ -22,4 +22,4 @@ async def receive_messages(stream):
 
     return (await anext(iterator), await anext(iterator))
 
-print(asyncio.run(receive_messages(message_stream())))
+#print(asyncio.run(receive_messages(message_stream())))
