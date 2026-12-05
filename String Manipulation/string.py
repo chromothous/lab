@@ -1,3 +1,14 @@
+# Function: ascii()
+# Category: String / Object Representation
+# Description: Returns a printable representation of an object,
+#              escaping non-ASCII characters using \x, \u, or \U.
+# Syntax: ascii(object)
+# Parameters: object (any Python object).
+# Returns: str (ASCII-compatible representation).
+# Behavior: Similar to repr(), but escapes non-ASCII characters.
+# Applications: Debugging, logging, and ASCII-compatible output.
+# Example: ascii("café") returns "'caf\\xe9'"
+
 def sanitize_logs(messages: list):
     ascii_converted = []
 
