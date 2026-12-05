@@ -32,4 +32,4 @@ products = [
     {"name": "Monitor", "price": 200, "quantity": 1}
 ]
 
-#print(calculate_invoice(products, 0.10))
+print(calculate_invoice(products, 0.10))

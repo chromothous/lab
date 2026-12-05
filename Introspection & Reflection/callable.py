@@ -28,13 +28,13 @@ def execute_task(task):
     else:
         return task()
 
-#print(execute_task(startup))        # System started.
-#print(execute_task(shutdown))       # System stopped.
-#print(execute_task(diagnostics))    # Diagnostics completed.
-#print(execute_task(lambda: 100))    # 100
-#print(execute_task(list))           # []
-#print(execute_task(dict))           # {}
-#print(execute_task("startup"))      # Object is not callable.
-#print(execute_task(42))             # Object is not callable.
-#print(execute_task(None))           # Object is not callable.
-#print(execute_task([1, 2, 3]))      # Object is not callable.
+print(execute_task(startup))        # System started.
+print(execute_task(shutdown))       # System stopped.
+print(execute_task(diagnostics))    # Diagnostics completed.
+print(execute_task(lambda: 100))    # 100
+print(execute_task(list))           # []
+print(execute_task(dict))           # {}
+print(execute_task("startup"))      # Object is not callable.
+print(execute_task(42))             # Object is not callable.
+print(execute_task(None))           # Object is not callable.
+print(execute_task([1, 2, 3]))      # Object is not callable.
