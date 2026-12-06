@@ -21,7 +21,6 @@ class Hardware:
         self.manufacturer = "NVIDIA"
         self.temperature = 72
         self.voltage = 1.05
-        self.fan_speed = 1800
 
 def remove_attributes(obj, attributes: list):
     deleted_attr_count = 0
@@ -38,7 +37,7 @@ def remove_attributes(obj, attributes: list):
 gpu = Hardware()
 
 print(remove_attributes(gpu, ["voltage"]))
-# 0
+# 1
 
 print(remove_attributes(gpu, ["temperature", "nonexistent"]))
 # 1
